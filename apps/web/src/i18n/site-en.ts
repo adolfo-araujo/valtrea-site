@@ -111,6 +111,21 @@ export const siteEn: typeof sitePt = {
       { icon: "shield", title: "Everything in your name", text: "Domain, accounts and code are registered in the client's name. The project is yours." },
     ],
   },
+  voto: {
+    kicker: "Valtrea product",
+    title: "Valtrea Voto: online meetings and elections",
+    sub: "Electronic voting for condominiums, associations, organizations and events. Each person gets a login and votes from their phone, at home or at the in-person meeting. In Portuguese, for Brazil.",
+    points: [
+      "Secret ballot with a receipt and a public ballot box to check",
+      "Quorum, proxies and weighted votes",
+      "Built-in Zoom and Google Meet, minutes ready to sign",
+      "LGPD compliant, with data erased on schedule",
+    ],
+    cta: "See Valtrea Voto",
+    talk: "Talk about my meeting",
+    subject: "Valtrea Voto",
+    message: "Hi! I'd like to know how to use Valtrea Voto for my meeting.",
+  },
   showcase: {
     title: "See some of our projects",
     cta: "See projects",

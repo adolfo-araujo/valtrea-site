@@ -25,7 +25,7 @@ export const SERVICOS: Servico[] = [
   { id: "pulso-api", nome: "Valtrea Pulso (API)", url: "https://valtrea-pulso-api.onrender.com/actuator/health", frequencia: "6h", limiteMs: 75_000 },
   { id: "volta", nome: "Valtrea Volta", url: "https://volta.valtrea.com.br/", frequencia: "15min", limiteMs: 15_000 },
   { id: "volta-api", nome: "Valtrea Volta (API)", url: "https://valtrea-volta-api.onrender.com/actuator/health", frequencia: "6h", limiteMs: 75_000 },
-  { id: "pay-api", nome: "Valtrea Pay (API)", url: "https://valtrea-pay-api.onrender.com/actuator/health", frequencia: "6h", limiteMs: 75_000 },
+  { id: "voto", nome: "Valtrea Voto", url: "https://voto.valtrea.com.br/api/saude", frequencia: "6h", limiteMs: 75_000 },
 ];
 
 const FALHAS_PARA_AVISAR = 2;

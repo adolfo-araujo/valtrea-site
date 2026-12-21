@@ -211,3 +211,9 @@ code {
     transform: none;
   }
 }
+
+.container > *,
+[class*="-grid"] > *,
+[class*="-inner"] > * {
+  min-width: 0;
+}

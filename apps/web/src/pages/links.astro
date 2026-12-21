@@ -5,12 +5,13 @@ import { company, socialUrl } from "../config/company";
 import { liveProducts } from "../config/showcase";
 import Layout from "../layouts/Layout.astro";
 
-const accents: Record<string, string> = { finance: "#4ade80", agora: "#facc15", volta: "#60a5fa", pulso: "#c084fc" };
+const accents: Record<string, string> = { finance: "#4ade80", agora: "#facc15", volta: "#60a5fa", pulso: "#c084fc", voto: "#34d399" };
 const subtitles: Record<string, string> = {
   finance: "Seu dinheiro organizado, de graça",
   agora: "Horário vago no salão, hoje",
   volta: "Achou? O dono fica sabendo",
   pulso: "Melhorias para o seu bairro",
+  voto: "Assembleias e eleições pela internet",
 };
 const cards = liveProducts.map((product) => ({
   id: product.id,

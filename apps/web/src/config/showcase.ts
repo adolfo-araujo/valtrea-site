@@ -15,6 +15,15 @@ const domainOf = (url: string) => url.replace(/^https?:\/\//, "").replace(/\/$/,
 
 export const liveProducts: ShowcaseItem[] = [
   {
+    id: "voto",
+    name: "Valtrea Voto",
+    href: company.products.voto,
+    domain: domainOf(company.products.voto),
+    pt: "Votação eletrônica para assembleias de condomínio e associação e para eleições: voto secreto com recibo, quórum, procuração, ata pronta e Zoom ou Google Meet integrados.",
+    en: "Electronic voting for condominium and association meetings and elections: secret ballot with receipt, quorum, proxies, ready-made minutes and built-in Zoom or Google Meet.",
+    hue: 145, icon: "vote",
+  },
+  {
     id: "finance",
     name: "Valtrea Finance",
     href: company.products.finance,
@@ -65,5 +74,4 @@ export const androidApps = [
   { id: "agora", name: "Agora" },
   { id: "volta", name: "Volta" },
   { id: "pulso", name: "Pulso" },
-  { id: "pay", name: "Pay" },
 ];
