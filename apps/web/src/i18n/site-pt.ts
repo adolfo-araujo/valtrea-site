@@ -109,6 +109,21 @@ export const sitePt = {
       { icon: "shield", title: "Tudo no seu nome", text: "Domínio, contas e código ficam registrados no nome do cliente. O projeto é seu." },
     ],
   },
+  voto: {
+    kicker: "Produto Valtrea",
+    title: "Valtrea Voto: assembleias e eleições pela internet",
+    sub: "Votação eletrônica para condomínios, associações, entidades e eventos. Cada pessoa recebe login e senha e vota pelo celular, de casa ou na assembleia presencial.",
+    points: [
+      "Voto secreto com recibo e urna pública para conferir",
+      "Quórum, procuração e peso por fração ideal",
+      "Zoom e Google Meet integrados, ata pronta para assinar",
+      "Adequado à LGPD, com dados apagados no prazo",
+    ],
+    cta: "Conhecer o Voto",
+    talk: "Falar sobre a minha assembleia",
+    subject: "Valtrea Voto",
+    message: "Olá! Quero saber como usar o Valtrea Voto na minha assembleia.",
+  },
   showcase: {
     title: "Veja alguns dos nossos projetos",
     cta: "Ver projetos",

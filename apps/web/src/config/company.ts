@@ -6,7 +6,7 @@ export const company = {
   country: "Brasil",
   domain: "valtrea.com.br",
   site: "https://www.valtrea.com.br",
-  whatsapp: "",
+  whatsapp: "5521970880083",
   instagram: "adolfo.martins_",
   tiktok: "joaoadolfo",
   youtube: "",
@@ -28,6 +28,7 @@ export const company = {
     agora: "https://agora.valtrea.com.br",
     volta: "https://volta.valtrea.com.br",
     pulso: "https://pulso.valtrea.com.br",
+    voto: "https://voto.valtrea.com.br",
   },
 };
 

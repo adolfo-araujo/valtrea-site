@@ -115,7 +115,7 @@ const stepLabel = (index: number) => `${s.process.stepLabel} ${index + 1} ${s.pr
         }
         <div class="svc-idea">
           <p>
-            <strong>{s.services.ideaStart}</strong>
+            <strong>{s.services.ideaStart}</strong>{" "}
             {s.services.ideaEnd}
           </p>
           <a class="svc-idea-btn liquid-glass" href={p.contact}>{s.services.ideaCta} <Icon name="arrow" size={18} /></a>
@@ -168,6 +168,34 @@ const stepLabel = (index: number) => `${s.process.stepLabel} ${index + 1} ${s.pr
             <div class="mock-cards"><span></span><span></span><span></span></div>
           </div>
           <span class="mock-sheen"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section voto" aria-labelledby="voto-title">
+    <div class="container">
+      <div class="voto-card liquid-glass reveal">
+        <div class="voto-text">
+          <p class="voto-kicker"><Icon name="vote" size={18} /> {s.voto.kicker}</p>
+          <h2 id="voto-title" class="voto-title">{s.voto.title}</h2>
+          <p class="voto-sub">{s.voto.sub}</p>
+          <ul class="voto-list">
+            {s.voto.points.map((ponto) => <li><Icon name="check" size={18} /> {ponto}</li>)}
+          </ul>
+          <div class="voto-actions">
+            <a class="voto-cta" href={company.products.voto} rel="noopener">{s.voto.cta} <Icon name="arrow-up-right" size={18} /></a>
+            <a class="voto-talk" href={talkUrl(s.voto.message, s.voto.subject)} rel="noopener" target="_blank"><Icon name={hasWhatsapp() ? "whatsapp" : "mail"} size={18} /> {s.voto.talk}</a>
+          </div>
+        </div>
+        <div class="voto-art" aria-hidden="true">
+          <div class="voto-ballot">
+            <p class="voto-q">Aprovar a reforma da fachada?</p>
+            <div class="voto-bar"><span>Sim</span><i style="width: 68%"></i><b>68%</b></div>
+            <div class="voto-bar voto-bar--no"><span>Não</span><i style="width: 27%"></i><b>27%</b></div>
+            <div class="voto-bar voto-bar--abs"><span>Abst.</span><i style="width: 5%"></i><b>5%</b></div>
+            <p class="voto-receipt">Recibo: K7QM-2XPA-9TRD</p>
+          </div>
         </div>
       </div>
     </div>
@@ -400,6 +428,7 @@ const stepLabel = (index: number) => `${s.process.stepLabel} ${index + 1} ${s.pr
 
   .hero-inner {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     justify-items: center;
     gap: 2.5rem;
     text-align: center;
@@ -1008,6 +1037,148 @@ const stepLabel = (index: number) => `${s.process.stepLabel} ${index + 1} ${s.pr
     }
   }
 
+  .voto-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    align-items: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border-radius: 2rem;
+  }
+
+  .voto-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0 0 0.6rem;
+    color: var(--brand-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .voto-title {
+    margin: 0;
+    font-size: clamp(1.8rem, 4.4vw, 3rem);
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+  }
+
+  .voto-sub {
+    margin: 0.9rem 0 0;
+    color: var(--text-soft);
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  .voto-list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1.2rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .voto-list li {
+    display: flex;
+    gap: 0.55rem;
+    align-items: flex-start;
+    line-height: 1.45;
+  }
+
+  .voto-list :global(svg) {
+    flex: none;
+    margin-top: 0.15rem;
+    color: var(--brand-deep);
+  }
+
+  .voto-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 1.6rem;
+  }
+
+  .voto-cta,
+  .voto-talk {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding: 0.8rem 1.4rem;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .voto-cta {
+    background: var(--text);
+    color: var(--bg);
+  }
+
+  .voto-talk {
+    border: 1px solid var(--line-strong);
+    color: var(--text);
+  }
+
+  .voto-ballot {
+    display: grid;
+    gap: 0.7rem;
+    padding: 1.4rem;
+    border-radius: 1.4rem;
+    background: var(--surface);
+    box-shadow: 0 20px 50px -24px rgba(15, 61, 46, 0.35);
+  }
+
+  .voto-q {
+    margin: 0 0 0.3rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+
+  .voto-bar {
+    position: relative;
+    display: grid;
+    grid-template-columns: 3.2rem minmax(0, 1fr) 2.8rem;
+    gap: 0.6rem;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+
+  .voto-bar i {
+    display: block;
+    height: 0.7rem;
+    border-radius: 999px;
+    background: #3a8a2a;
+  }
+
+  .voto-bar--no i {
+    background: #c2410c;
+  }
+
+  .voto-bar--abs i {
+    background: #9ca3af;
+  }
+
+  .voto-bar b {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .voto-receipt {
+    margin: 0.4rem 0 0;
+    color: var(--text-soft);
+    font-family: ui-monospace, monospace;
+    font-size: 0.8rem;
+  }
+
+  @media (max-width: 860px) {
+    .voto-card {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
   .showcase {
     position: relative;
     display: grid;
@@ -1507,7 +1678,7 @@ const stepLabel = (index: number) => `${s.process.stepLabel} ${index + 1} ${s.pr
     .svc-panel,
     .guar-grid,
     .hire-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .svc-art {
